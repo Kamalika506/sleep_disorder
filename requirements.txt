@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+streamlit
+pandas
+numpy
+joblib
+scikit-learn
+imbalanced-learn
+plotly
+requests
+pydantic
